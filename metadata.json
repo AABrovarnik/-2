@@ -1,0 +1,6 @@
+{
+  "name": "AI-Кулинар",
+  "description": "Интеллектуальный помощник на кухне, который предлагает рецепты на основе фотографий ваших продуктов. Поддерживает голосовое общение и диетические фильтры.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["AI Image Analysis", "Voice Recognition", "Speech Synthesis"]
+}
